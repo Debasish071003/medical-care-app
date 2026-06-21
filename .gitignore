@@ -1,0 +1,6 @@
+largefile.zip
+*.log
+/Infosys-E-doctor/Infosys  E-doctor/node_modules
+node_modules/
+.env
+.vscode/
